@@ -1,4 +1,4 @@
-# TravelChecklist
+# Library
 
 Proyecto de práctica guiada con Django, Git y GitHub.
 
