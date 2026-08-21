@@ -1,0 +1,31 @@
+{% extends "books/base.html" %}
+
+{% block title %}
+{{ libro.title }}
+{% endblock %}
+
+{% block content %}
+<h2>{{ libro.title }}</h2>
+
+<p>
+    <strong>Autor:</strong>
+    {{ libro.author }}
+</p>
+
+<p>
+    <strong>Fecha de publicación:</strong>
+    {{ libro.published_date }}
+</p>
+
+<p>
+    <strong>Descripción:</strong>
+</p>
+
+<p>
+    {{ libro.description }}
+</p>
+
+<br>
+
+<a href="{% url 'books:books_list' %}">Volver al catálogo</a>
+{% endblock %}
